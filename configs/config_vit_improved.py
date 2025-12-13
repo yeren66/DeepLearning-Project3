@@ -11,13 +11,13 @@ from typing import Literal
 @dataclass
 class ImprovedConfig:
     """
-    改进配置 - 目标达到70%+准确率
+    Improved Configuration - Target: 70%+ Accuracy
     
-    主要改进：
-    1. 启用AutoAugment
-    2. 增加模型容量（depth=10, dim=224）
-    3. Label Smoothing（需要在train.py中启用）
-    4. 优化学习率和warmup
+    Key Improvements:
+    1. Enable AutoAugment
+    2. Increase model capacity (depth=10, dim=224)
+    3. Label Smoothing
+    4. Optimize learning rate and warmup
     """
     
     # ============================================================
@@ -45,7 +45,7 @@ class ImprovedConfig:
     in_channels: int = 3
     num_classes: int = 100
     
-    # 🚀 改进1: 增加模型容量
+    # Improvement 1: Increase model capacity
     embed_dim: int = 224        # 192 → 224
     depth: int = 10             # 9 → 10
     num_heads: int = 4          # 3 → 4
@@ -53,7 +53,7 @@ class ImprovedConfig:
     
     qkv_bias: bool = True
     
-    # 🚀 改进2: 增加Dropout正则化
+    # Improvement 2: Stronger dropout regularization
     drop_rate: float = 0.1      # 0.0 → 0.1
     attn_drop_rate: float = 0.1 # 0.0 → 0.1
     drop_path_rate: float = 0.2 # 0.1 → 0.2
@@ -68,21 +68,21 @@ class ImprovedConfig:
     # ============================================================
     seed: int = 42
     num_epochs: int = 200
-    batch_size: int = 256       # 双GPU
+    batch_size: int = 256       # Dual GPU
     num_workers: int = 8        # 4 → 8
     pin_memory: bool = True
     
     # Optimizer
     optimizer: str = 'adamw'
     
-    # 🚀 改进3: 优化学习率
-    learning_rate: float = 2e-3  # 1.5e-3 → 2e-3 (更激进)
+    # Improvement 3: Optimize learning rate
+    learning_rate: float = 2e-3  # 1.5e-3 → 2e-3 (more aggressive)
     weight_decay: float = 0.05
     betas: tuple = (0.9, 0.95)   # (0.9, 0.999) → (0.9, 0.95)
     grad_clip: float = 1.0
     
-    # 🚀 改进5: Label Smoothing
-    label_smoothing: float = 0.1  # 软化标签，提升泛化
+    # Improvement 4: Label Smoothing
+    label_smoothing: float = 0.1  # Soften labels, improve generalization
     
     # Learning rate scheduler
     lr_scheduler: str = 'cosine'
@@ -96,9 +96,9 @@ class ImprovedConfig:
     random_crop_padding: int = 4
     random_horizontal_flip: bool = True
     
-    # 🚀 改进4: 启用AutoAugment
-    use_autoaugment: bool = True   # False → True ⭐⭐⭐
-    use_randaugment: bool = False  # 二选一即可
+    # Improvement 5: Enable AutoAugment
+    use_autoaugment: bool = True   # False → True
+    use_randaugment: bool = False  # Choose one
     use_cutout: bool = True
     cutout_length: int = 16
     
@@ -138,26 +138,26 @@ improved_config = ImprovedConfig()
 
 
 # ============================================================
-# Quick training script
+# Quick Training Script
 # ============================================================
 """
-使用方法：
+Usage:
 
-# 方法1: 在train.py中导入改进配置
+# Method 1: Import improved config in train.py
 from configs.config_vit_improved import improved_config as config
 
-# 方法2: 命令行覆盖参数
+# Method 2: Override parameters via command line
 python train.py --exp-name vit_improved --epochs 200 --batch-size 256 --lr 2e-3
 
-# 预期结果：
-- 当前基线: ~64%
-- 改进配置: ~68-72%
-- 提升: +4-8%
+# Expected Results:
+- Current baseline: ~64%
+- Improved config: ~68-72%
+- Improvement: +4-8%
 
-# 关键改进：
+# Key Improvements:
 1. AutoAugment: +2-4%
-2. 模型容量: +2-4%
-3. Dropout增强: +0.5-1%
-4. LR优化: +1-2%
+2. Model capacity: +2-4%
+3. Dropout enhancement: +0.5-1%
+4. LR optimization: +1-2%
 """
 
