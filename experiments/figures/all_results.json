@@ -1,0 +1,38 @@
+{
+    "vit_improved_v1": {
+        "display_name": "完整改进模型",
+        "top1": 70.49,
+        "top5": 91.9,
+        "best_epoch": 94
+    },
+    "ablation_baseline": {
+        "display_name": "基线模型 (小+无AutoAug)",
+        "top1": 67.41,
+        "top5": 88.34,
+        "best_epoch": 86
+    },
+    "ablation_autoaug": {
+        "display_name": "基线 + AutoAugment",
+        "top1": 70.3,
+        "top5": 91.39,
+        "best_epoch": 98
+    },
+    "ablation_large_model": {
+        "display_name": "基线 + 大模型",
+        "top1": 68.72,
+        "top5": 88.66,
+        "best_epoch": 99
+    },
+    "ablation_no_cnn_stem": {
+        "display_name": "完整 - CNN Stem",
+        "top1": 65.27,
+        "top5": 88.81,
+        "best_epoch": 99
+    },
+    "ablation_cnn_baseline": {
+        "display_name": "CNN基线",
+        "top1": 79.47,
+        "top5": 95.15,
+        "best_epoch": 94
+    }
+}

@@ -170,11 +170,22 @@ def main():
     model = create_model(config)
     model = model.to(device)
     
+    # Multi-GPU support
+    if torch.cuda.device_count() > 1:
+        logger.info(f"Using {torch.cuda.device_count()} GPUs for training (DataParallel)")
+        model = nn.DataParallel(model)
+    else:
+        logger.info(f"Using single GPU/CPU for training")
+    
     num_params = count_parameters(model)
     logger.info(f"Model parameters: {num_params:,}")
     
     # Loss function
-    criterion = nn.CrossEntropyLoss()
+    # Label Smoothing improves generalization
+    label_smoothing = getattr(config, 'label_smoothing', 0.0)
+    criterion = nn.CrossEntropyLoss(label_smoothing=label_smoothing)
+    if label_smoothing > 0:
+        logger.info(f"Using Label Smoothing: {label_smoothing}")
     
     # Optimizer
     if config.optimizer == 'adamw':

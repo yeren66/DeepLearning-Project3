@@ -1,0 +1,313 @@
+2025-12-12 21:24:37,352 - INFO - Experiment: vit_improved_v1
+2025-12-12 21:24:37,352 - INFO - Configuration:
+Config(exp_name='vit_improved_v1', project_root='/root/sy/DeepLearning-Project3', data_dir='/root/sy/DeepLearning-Project3/data', checkpoint_dir='/root/sy/DeepLearning-Project3/experiments/checkpoints', log_dir='/root/sy/DeepLearning-Project3/experiments/logs', model_type='vit', img_size=32, patch_size=4, in_channels=3, num_classes=100, embed_dim=224, depth=10, num_heads=4, mlp_ratio=4.0, qkv_bias=True, drop_rate=0.1, attn_drop_rate=0.1, drop_path_rate=0.2, use_cnn_stem=True, pos_encoding_type='learnable', pool_type='cls', seed=42, num_epochs=100, batch_size=256, num_workers=8, pin_memory=True, optimizer='adamw', learning_rate=0.002, weight_decay=0.05, betas=(0.9, 0.95), grad_clip=1.0, label_smoothing=0.1, lr_scheduler='cosine', warmup_epochs=15, min_lr=1e-06, random_crop_padding=4, random_horizontal_flip=True, use_autoaugment=True, use_randaugment=False, use_cutout=True, cutout_length=16, use_mixup=True, use_cutmix=True, mixup_alpha=0.8, cutmix_alpha=1.0, mixup_prob=0.5, mean=(0.5071, 0.4867, 0.4408), std=(0.2675, 0.2565, 0.2761), print_freq=50, eval_freq=1, save_freq=10, save_best=True, device='cuda')
+2025-12-12 21:24:37,366 - INFO - Loading CIFAR-100 dataset...
+2025-12-12 21:24:39,236 - INFO - Creating model: vit
+2025-12-12 21:24:41,011 - INFO - Using 2 GPUs for training (DataParallel)
+2025-12-12 21:24:41,012 - INFO - Model parameters: 6,372,900
+2025-12-12 21:24:41,012 - INFO - Using Label Smoothing: 0.1
+2025-12-12 21:24:41,013 - INFO - Using Mixup/CutMix augmentation
+2025-12-12 21:24:41,013 - INFO - Starting training...
+2025-12-12 21:24:41,013 - INFO - 
+Epoch 0/100 - LR: 0.000000
+2025-12-12 21:25:10,067 - INFO - Epoch 0: Train Loss: 4.6571, Train Top-1: 0.95%, Test Loss: 4.6602, Test Top-1: 0.92%, Test Top-5: 5.01%
+2025-12-12 21:25:10,328 - INFO - 
+Epoch 1/100 - LR: 0.000133
+2025-12-12 21:25:35,053 - INFO - Epoch 1: Train Loss: 4.3835, Train Top-1: 4.90%, Test Loss: 4.0326, Test Top-1: 11.28%, Test Top-5: 33.89%
+2025-12-12 21:25:35,355 - INFO - 
+Epoch 2/100 - LR: 0.000267
+2025-12-12 21:25:59,725 - INFO - Epoch 2: Train Loss: 4.2305, Train Top-1: 7.38%, Test Loss: 3.8322, Test Top-1: 14.75%, Test Top-5: 40.40%
+2025-12-12 21:25:59,998 - INFO - 
+Epoch 3/100 - LR: 0.000400
+2025-12-12 21:26:23,984 - INFO - Epoch 3: Train Loss: 4.1290, Train Top-1: 9.24%, Test Loss: 3.6407, Test Top-1: 19.16%, Test Top-5: 47.63%
+2025-12-12 21:26:24,244 - INFO - 
+Epoch 4/100 - LR: 0.000533
+2025-12-12 21:26:48,125 - INFO - Epoch 4: Train Loss: 4.0162, Train Top-1: 11.00%, Test Loss: 3.5739, Test Top-1: 19.60%, Test Top-5: 49.44%
+2025-12-12 21:26:48,399 - INFO - 
+Epoch 5/100 - LR: 0.000667
+2025-12-12 21:27:12,457 - INFO - Epoch 5: Train Loss: 3.9652, Train Top-1: 12.04%, Test Loss: 3.4881, Test Top-1: 21.64%, Test Top-5: 50.77%
+2025-12-12 21:27:12,759 - INFO - 
+Epoch 6/100 - LR: 0.000800
+2025-12-12 21:27:36,483 - INFO - Epoch 6: Train Loss: 3.9215, Train Top-1: 12.72%, Test Loss: 3.3414, Test Top-1: 24.93%, Test Top-5: 56.50%
+2025-12-12 21:27:36,752 - INFO - 
+Epoch 7/100 - LR: 0.000933
+2025-12-12 21:28:00,646 - INFO - Epoch 7: Train Loss: 3.9210, Train Top-1: 13.09%, Test Loss: 3.3418, Test Top-1: 25.65%, Test Top-5: 56.67%
+2025-12-12 21:28:00,922 - INFO - 
+Epoch 8/100 - LR: 0.001067
+2025-12-12 21:28:25,344 - INFO - Epoch 8: Train Loss: 3.8465, Train Top-1: 15.16%, Test Loss: 3.2547, Test Top-1: 27.89%, Test Top-5: 60.12%
+2025-12-12 21:28:25,634 - INFO - 
+Epoch 9/100 - LR: 0.001200
+2025-12-12 21:28:49,753 - INFO - Epoch 9: Train Loss: 3.7680, Train Top-1: 15.49%, Test Loss: 3.0615, Test Top-1: 31.47%, Test Top-5: 63.63%
+2025-12-12 21:28:50,052 - INFO - 
+Epoch 10/100 - LR: 0.001333
+2025-12-12 21:29:14,274 - INFO - Epoch 10: Train Loss: 3.8182, Train Top-1: 14.94%, Test Loss: 3.1136, Test Top-1: 30.14%, Test Top-5: 62.84%
+2025-12-12 21:29:14,274 - INFO - 
+Epoch 11/100 - LR: 0.001467
+2025-12-12 21:29:38,599 - INFO - Epoch 11: Train Loss: 3.7572, Train Top-1: 16.61%, Test Loss: 3.0570, Test Top-1: 31.04%, Test Top-5: 63.87%
+2025-12-12 21:29:38,599 - INFO - 
+Epoch 12/100 - LR: 0.001600
+2025-12-12 21:30:02,483 - INFO - Epoch 12: Train Loss: 3.7664, Train Top-1: 15.25%, Test Loss: 3.0130, Test Top-1: 32.85%, Test Top-5: 65.24%
+2025-12-12 21:30:02,758 - INFO - 
+Epoch 13/100 - LR: 0.001733
+2025-12-12 21:30:27,397 - INFO - Epoch 13: Train Loss: 3.6883, Train Top-1: 17.31%, Test Loss: 2.9958, Test Top-1: 33.36%, Test Top-5: 65.65%
+2025-12-12 21:30:27,670 - INFO - 
+Epoch 14/100 - LR: 0.001867
+2025-12-12 21:30:51,673 - INFO - Epoch 14: Train Loss: 3.6724, Train Top-1: 18.51%, Test Loss: 3.0611, Test Top-1: 31.64%, Test Top-5: 63.83%
+2025-12-12 21:30:51,674 - INFO - 
+Epoch 15/100 - LR: 0.002000
+2025-12-12 21:31:15,892 - INFO - Epoch 15: Train Loss: 3.6204, Train Top-1: 20.47%, Test Loss: 2.7995, Test Top-1: 37.24%, Test Top-5: 71.02%
+2025-12-12 21:31:16,157 - INFO - 
+Epoch 16/100 - LR: 0.001999
+2025-12-12 21:31:40,058 - INFO - Epoch 16: Train Loss: 3.5751, Train Top-1: 20.55%, Test Loss: 2.8508, Test Top-1: 36.66%, Test Top-5: 71.01%
+2025-12-12 21:31:40,059 - INFO - 
+Epoch 17/100 - LR: 0.001997
+2025-12-12 21:32:03,932 - INFO - Epoch 17: Train Loss: 3.5606, Train Top-1: 20.47%, Test Loss: 2.7800, Test Top-1: 38.91%, Test Top-5: 71.19%
+2025-12-12 21:32:04,229 - INFO - 
+Epoch 18/100 - LR: 0.001994
+2025-12-12 21:32:28,107 - INFO - Epoch 18: Train Loss: 3.4789, Train Top-1: 22.27%, Test Loss: 2.7942, Test Top-1: 39.30%, Test Top-5: 71.69%
+2025-12-12 21:32:28,401 - INFO - 
+Epoch 19/100 - LR: 0.001989
+2025-12-12 21:32:52,833 - INFO - Epoch 19: Train Loss: 3.5075, Train Top-1: 22.05%, Test Loss: 2.6217, Test Top-1: 42.25%, Test Top-5: 75.05%
+2025-12-12 21:32:53,113 - INFO - 
+Epoch 20/100 - LR: 0.001983
+2025-12-12 21:33:17,419 - INFO - Epoch 20: Train Loss: 3.4804, Train Top-1: 22.70%, Test Loss: 2.6397, Test Top-1: 42.10%, Test Top-5: 74.81%
+2025-12-12 21:33:17,419 - INFO - 
+Epoch 21/100 - LR: 0.001976
+2025-12-12 21:33:41,489 - INFO - Epoch 21: Train Loss: 3.4276, Train Top-1: 24.56%, Test Loss: 2.7209, Test Top-1: 40.33%, Test Top-5: 73.09%
+2025-12-12 21:33:41,490 - INFO - 
+Epoch 22/100 - LR: 0.001967
+2025-12-12 21:34:06,418 - INFO - Epoch 22: Train Loss: 3.4132, Train Top-1: 24.11%, Test Loss: 2.5303, Test Top-1: 44.76%, Test Top-5: 77.67%
+2025-12-12 21:34:06,713 - INFO - 
+Epoch 23/100 - LR: 0.001957
+2025-12-12 21:34:30,960 - INFO - Epoch 23: Train Loss: 3.4072, Train Top-1: 25.12%, Test Loss: 2.5098, Test Top-1: 45.61%, Test Top-5: 78.43%
+2025-12-12 21:34:31,257 - INFO - 
+Epoch 24/100 - LR: 0.001945
+2025-12-12 21:34:55,412 - INFO - Epoch 24: Train Loss: 3.3555, Train Top-1: 26.19%, Test Loss: 2.4520, Test Top-1: 47.37%, Test Top-5: 79.11%
+2025-12-12 21:34:55,698 - INFO - 
+Epoch 25/100 - LR: 0.001933
+2025-12-12 21:35:19,704 - INFO - Epoch 25: Train Loss: 3.3567, Train Top-1: 25.00%, Test Loss: 2.4572, Test Top-1: 47.45%, Test Top-5: 79.07%
+2025-12-12 21:35:19,959 - INFO - 
+Epoch 26/100 - LR: 0.001919
+2025-12-12 21:35:43,931 - INFO - Epoch 26: Train Loss: 3.3056, Train Top-1: 27.61%, Test Loss: 2.4274, Test Top-1: 47.45%, Test Top-5: 79.13%
+2025-12-12 21:35:43,931 - INFO - 
+Epoch 27/100 - LR: 0.001903
+2025-12-12 21:36:07,970 - INFO - Epoch 27: Train Loss: 3.2503, Train Top-1: 28.22%, Test Loss: 2.4186, Test Top-1: 48.16%, Test Top-5: 79.27%
+2025-12-12 21:36:08,236 - INFO - 
+Epoch 28/100 - LR: 0.001887
+2025-12-12 21:36:31,728 - INFO - Epoch 28: Train Loss: 3.2289, Train Top-1: 29.71%, Test Loss: 2.4302, Test Top-1: 49.37%, Test Top-5: 79.92%
+2025-12-12 21:36:32,004 - INFO - 
+Epoch 29/100 - LR: 0.001869
+2025-12-12 21:36:56,279 - INFO - Epoch 29: Train Loss: 3.3113, Train Top-1: 27.38%, Test Loss: 2.4940, Test Top-1: 46.79%, Test Top-5: 78.40%
+2025-12-12 21:36:56,403 - INFO - 
+Epoch 30/100 - LR: 0.001850
+2025-12-12 21:37:19,663 - INFO - Epoch 30: Train Loss: 3.1617, Train Top-1: 30.61%, Test Loss: 2.2960, Test Top-1: 51.55%, Test Top-5: 81.89%
+2025-12-12 21:37:19,961 - INFO - 
+Epoch 31/100 - LR: 0.001830
+2025-12-12 21:37:43,720 - INFO - Epoch 31: Train Loss: 3.1670, Train Top-1: 29.41%, Test Loss: 2.3311, Test Top-1: 50.75%, Test Top-5: 80.94%
+2025-12-12 21:37:43,721 - INFO - 
+Epoch 32/100 - LR: 0.001809
+2025-12-12 21:38:07,760 - INFO - Epoch 32: Train Loss: 3.2137, Train Top-1: 29.21%, Test Loss: 2.3549, Test Top-1: 50.71%, Test Top-5: 81.37%
+2025-12-12 21:38:07,761 - INFO - 
+Epoch 33/100 - LR: 0.001787
+2025-12-12 21:38:31,819 - INFO - Epoch 33: Train Loss: 3.1586, Train Top-1: 32.03%, Test Loss: 2.3207, Test Top-1: 51.79%, Test Top-5: 82.52%
+2025-12-12 21:38:32,105 - INFO - 
+Epoch 34/100 - LR: 0.001764
+2025-12-12 21:38:56,210 - INFO - Epoch 34: Train Loss: 3.1195, Train Top-1: 32.68%, Test Loss: 2.2199, Test Top-1: 53.51%, Test Top-5: 83.68%
+2025-12-12 21:38:56,470 - INFO - 
+Epoch 35/100 - LR: 0.001739
+2025-12-12 21:39:20,623 - INFO - Epoch 35: Train Loss: 3.1568, Train Top-1: 30.02%, Test Loss: 2.2699, Test Top-1: 53.51%, Test Top-5: 82.44%
+2025-12-12 21:39:20,623 - INFO - 
+Epoch 36/100 - LR: 0.001714
+2025-12-12 21:39:45,142 - INFO - Epoch 36: Train Loss: 3.1220, Train Top-1: 31.69%, Test Loss: 2.1981, Test Top-1: 54.79%, Test Top-5: 84.10%
+2025-12-12 21:39:45,425 - INFO - 
+Epoch 37/100 - LR: 0.001687
+2025-12-12 21:40:09,358 - INFO - Epoch 37: Train Loss: 3.1659, Train Top-1: 30.46%, Test Loss: 2.1797, Test Top-1: 54.92%, Test Top-5: 84.62%
+2025-12-12 21:40:09,633 - INFO - 
+Epoch 38/100 - LR: 0.001660
+2025-12-12 21:40:33,178 - INFO - Epoch 38: Train Loss: 3.1190, Train Top-1: 32.43%, Test Loss: 2.1770, Test Top-1: 55.39%, Test Top-5: 84.81%
+2025-12-12 21:40:33,439 - INFO - 
+Epoch 39/100 - LR: 0.001632
+2025-12-12 21:40:57,279 - INFO - Epoch 39: Train Loss: 3.0770, Train Top-1: 33.14%, Test Loss: 2.1495, Test Top-1: 56.44%, Test Top-5: 85.31%
+2025-12-12 21:40:57,560 - INFO - 
+Epoch 40/100 - LR: 0.001603
+2025-12-12 21:41:21,659 - INFO - Epoch 40: Train Loss: 3.0871, Train Top-1: 32.86%, Test Loss: 2.1734, Test Top-1: 55.22%, Test Top-5: 84.23%
+2025-12-12 21:41:21,660 - INFO - 
+Epoch 41/100 - LR: 0.001573
+2025-12-12 21:41:45,225 - INFO - Epoch 41: Train Loss: 3.1210, Train Top-1: 32.25%, Test Loss: 2.2095, Test Top-1: 55.24%, Test Top-5: 83.83%
+2025-12-12 21:41:45,226 - INFO - 
+Epoch 42/100 - LR: 0.001542
+2025-12-12 21:42:09,565 - INFO - Epoch 42: Train Loss: 3.0376, Train Top-1: 34.03%, Test Loss: 2.1670, Test Top-1: 55.46%, Test Top-5: 84.82%
+2025-12-12 21:42:09,566 - INFO - 
+Epoch 43/100 - LR: 0.001511
+2025-12-12 21:42:34,033 - INFO - Epoch 43: Train Loss: 3.1186, Train Top-1: 32.11%, Test Loss: 2.0872, Test Top-1: 57.94%, Test Top-5: 85.80%
+2025-12-12 21:42:34,325 - INFO - 
+Epoch 44/100 - LR: 0.001479
+2025-12-12 21:42:58,034 - INFO - Epoch 44: Train Loss: 3.0299, Train Top-1: 34.62%, Test Loss: 2.0949, Test Top-1: 58.02%, Test Top-5: 86.08%
+2025-12-12 21:42:58,437 - INFO - 
+Epoch 45/100 - LR: 0.001446
+2025-12-12 21:43:21,845 - INFO - Epoch 45: Train Loss: 2.9756, Train Top-1: 34.56%, Test Loss: 2.0747, Test Top-1: 58.55%, Test Top-5: 86.56%
+2025-12-12 21:43:22,109 - INFO - 
+Epoch 46/100 - LR: 0.001413
+2025-12-12 21:43:46,224 - INFO - Epoch 46: Train Loss: 2.9826, Train Top-1: 35.21%, Test Loss: 2.0455, Test Top-1: 58.95%, Test Top-5: 87.10%
+2025-12-12 21:43:46,499 - INFO - 
+Epoch 47/100 - LR: 0.001379
+2025-12-12 21:44:09,874 - INFO - Epoch 47: Train Loss: 2.9350, Train Top-1: 38.17%, Test Loss: 2.0462, Test Top-1: 58.79%, Test Top-5: 86.64%
+2025-12-12 21:44:09,875 - INFO - 
+Epoch 48/100 - LR: 0.001344
+2025-12-12 21:44:34,333 - INFO - Epoch 48: Train Loss: 2.9541, Train Top-1: 36.30%, Test Loss: 2.0126, Test Top-1: 59.58%, Test Top-5: 87.27%
+2025-12-12 21:44:34,592 - INFO - 
+Epoch 49/100 - LR: 0.001309
+2025-12-12 21:44:59,042 - INFO - Epoch 49: Train Loss: 2.9969, Train Top-1: 33.81%, Test Loss: 2.0187, Test Top-1: 59.67%, Test Top-5: 87.03%
+2025-12-12 21:44:59,298 - INFO - 
+Epoch 50/100 - LR: 0.001274
+2025-12-12 21:45:22,995 - INFO - Epoch 50: Train Loss: 2.9034, Train Top-1: 36.39%, Test Loss: 2.0138, Test Top-1: 59.97%, Test Top-5: 87.36%
+2025-12-12 21:45:23,274 - INFO - 
+Epoch 51/100 - LR: 0.001238
+2025-12-12 21:45:47,067 - INFO - Epoch 51: Train Loss: 2.9253, Train Top-1: 38.38%, Test Loss: 2.0791, Test Top-1: 58.89%, Test Top-5: 86.03%
+2025-12-12 21:45:47,068 - INFO - 
+Epoch 52/100 - LR: 0.001202
+2025-12-12 21:46:11,415 - INFO - Epoch 52: Train Loss: 2.9436, Train Top-1: 37.01%, Test Loss: 2.0144, Test Top-1: 60.92%, Test Top-5: 87.61%
+2025-12-12 21:46:11,746 - INFO - 
+Epoch 53/100 - LR: 0.001166
+2025-12-12 21:46:36,003 - INFO - Epoch 53: Train Loss: 2.8487, Train Top-1: 39.53%, Test Loss: 2.0563, Test Top-1: 59.97%, Test Top-5: 86.65%
+2025-12-12 21:46:36,004 - INFO - 
+Epoch 54/100 - LR: 0.001129
+2025-12-12 21:46:59,991 - INFO - Epoch 54: Train Loss: 2.8478, Train Top-1: 38.43%, Test Loss: 1.9683, Test Top-1: 61.69%, Test Top-5: 88.02%
+2025-12-12 21:47:00,257 - INFO - 
+Epoch 55/100 - LR: 0.001093
+2025-12-12 21:47:24,823 - INFO - Epoch 55: Train Loss: 2.8597, Train Top-1: 40.10%, Test Loss: 1.9265, Test Top-1: 62.68%, Test Top-5: 88.43%
+2025-12-12 21:47:25,104 - INFO - 
+Epoch 56/100 - LR: 0.001056
+2025-12-12 21:47:49,651 - INFO - Epoch 56: Train Loss: 2.7611, Train Top-1: 42.09%, Test Loss: 1.9625, Test Top-1: 61.91%, Test Top-5: 87.79%
+2025-12-12 21:47:49,651 - INFO - 
+Epoch 57/100 - LR: 0.001019
+2025-12-12 21:48:14,267 - INFO - Epoch 57: Train Loss: 2.8167, Train Top-1: 40.31%, Test Loss: 1.8836, Test Top-1: 63.66%, Test Top-5: 89.22%
+2025-12-12 21:48:14,541 - INFO - 
+Epoch 58/100 - LR: 0.000982
+2025-12-12 21:48:38,722 - INFO - Epoch 58: Train Loss: 2.8211, Train Top-1: 39.00%, Test Loss: 1.9096, Test Top-1: 63.08%, Test Top-5: 88.95%
+2025-12-12 21:48:38,723 - INFO - 
+Epoch 59/100 - LR: 0.000945
+2025-12-12 21:49:03,146 - INFO - Epoch 59: Train Loss: 2.7835, Train Top-1: 41.05%, Test Loss: 1.9294, Test Top-1: 63.07%, Test Top-5: 88.69%
+2025-12-12 21:49:03,281 - INFO - 
+Epoch 60/100 - LR: 0.000908
+2025-12-12 21:49:27,235 - INFO - Epoch 60: Train Loss: 2.8051, Train Top-1: 40.82%, Test Loss: 1.8770, Test Top-1: 64.42%, Test Top-5: 89.44%
+2025-12-12 21:49:27,506 - INFO - 
+Epoch 61/100 - LR: 0.000872
+2025-12-12 21:49:51,615 - INFO - Epoch 61: Train Loss: 2.7434, Train Top-1: 40.84%, Test Loss: 1.8723, Test Top-1: 64.91%, Test Top-5: 89.32%
+2025-12-12 21:49:51,892 - INFO - 
+Epoch 62/100 - LR: 0.000835
+2025-12-12 21:50:15,421 - INFO - Epoch 62: Train Loss: 2.6639, Train Top-1: 43.53%, Test Loss: 1.8807, Test Top-1: 64.39%, Test Top-5: 89.13%
+2025-12-12 21:50:15,421 - INFO - 
+Epoch 63/100 - LR: 0.000799
+2025-12-12 21:50:39,097 - INFO - Epoch 63: Train Loss: 2.7341, Train Top-1: 43.13%, Test Loss: 1.8794, Test Top-1: 64.18%, Test Top-5: 88.99%
+2025-12-12 21:50:39,098 - INFO - 
+Epoch 64/100 - LR: 0.000763
+2025-12-12 21:51:03,505 - INFO - Epoch 64: Train Loss: 2.6980, Train Top-1: 42.10%, Test Loss: 1.8447, Test Top-1: 65.57%, Test Top-5: 89.96%
+2025-12-12 21:51:03,773 - INFO - 
+Epoch 65/100 - LR: 0.000727
+2025-12-12 21:51:27,268 - INFO - Epoch 65: Train Loss: 2.7141, Train Top-1: 42.92%, Test Loss: 1.8387, Test Top-1: 65.91%, Test Top-5: 89.98%
+2025-12-12 21:51:27,539 - INFO - 
+Epoch 66/100 - LR: 0.000692
+2025-12-12 21:51:51,141 - INFO - Epoch 66: Train Loss: 2.6763, Train Top-1: 44.78%, Test Loss: 1.8328, Test Top-1: 66.11%, Test Top-5: 89.83%
+2025-12-12 21:51:51,410 - INFO - 
+Epoch 67/100 - LR: 0.000657
+2025-12-12 21:52:15,441 - INFO - Epoch 67: Train Loss: 2.6573, Train Top-1: 43.89%, Test Loss: 1.8101, Test Top-1: 66.59%, Test Top-5: 90.35%
+2025-12-12 21:52:15,718 - INFO - 
+Epoch 68/100 - LR: 0.000622
+2025-12-12 21:52:40,019 - INFO - Epoch 68: Train Loss: 2.6110, Train Top-1: 46.83%, Test Loss: 1.8275, Test Top-1: 65.99%, Test Top-5: 90.38%
+2025-12-12 21:52:40,020 - INFO - 
+Epoch 69/100 - LR: 0.000588
+2025-12-12 21:53:04,578 - INFO - Epoch 69: Train Loss: 2.7435, Train Top-1: 43.85%, Test Loss: 1.8047, Test Top-1: 67.06%, Test Top-5: 90.30%
+2025-12-12 21:53:04,855 - INFO - 
+Epoch 70/100 - LR: 0.000555
+2025-12-12 21:53:28,406 - INFO - Epoch 70: Train Loss: 2.6614, Train Top-1: 43.39%, Test Loss: 1.8002, Test Top-1: 66.94%, Test Top-5: 90.64%
+2025-12-12 21:53:28,407 - INFO - 
+Epoch 71/100 - LR: 0.000522
+2025-12-12 21:53:51,771 - INFO - Epoch 71: Train Loss: 2.6330, Train Top-1: 45.57%, Test Loss: 1.7926, Test Top-1: 67.01%, Test Top-5: 90.58%
+2025-12-12 21:53:51,771 - INFO - 
+Epoch 72/100 - LR: 0.000490
+2025-12-12 21:54:14,912 - INFO - Epoch 72: Train Loss: 2.6709, Train Top-1: 44.55%, Test Loss: 1.7759, Test Top-1: 67.59%, Test Top-5: 90.52%
+2025-12-12 21:54:15,180 - INFO - 
+Epoch 73/100 - LR: 0.000459
+2025-12-12 21:54:39,673 - INFO - Epoch 73: Train Loss: 2.6057, Train Top-1: 47.18%, Test Loss: 1.7839, Test Top-1: 66.81%, Test Top-5: 90.73%
+2025-12-12 21:54:39,674 - INFO - 
+Epoch 74/100 - LR: 0.000428
+2025-12-12 21:55:03,340 - INFO - Epoch 74: Train Loss: 2.5494, Train Top-1: 46.17%, Test Loss: 1.7716, Test Top-1: 67.98%, Test Top-5: 90.79%
+2025-12-12 21:55:03,636 - INFO - 
+Epoch 75/100 - LR: 0.000398
+2025-12-12 21:55:27,148 - INFO - Epoch 75: Train Loss: 2.4675, Train Top-1: 48.06%, Test Loss: 1.7638, Test Top-1: 67.95%, Test Top-5: 90.73%
+2025-12-12 21:55:27,149 - INFO - 
+Epoch 76/100 - LR: 0.000369
+2025-12-12 21:55:51,788 - INFO - Epoch 76: Train Loss: 2.6992, Train Top-1: 43.58%, Test Loss: 1.7513, Test Top-1: 68.55%, Test Top-5: 91.05%
+2025-12-12 21:55:52,216 - INFO - 
+Epoch 77/100 - LR: 0.000341
+2025-12-12 21:56:16,512 - INFO - Epoch 77: Train Loss: 2.5776, Train Top-1: 47.22%, Test Loss: 1.7562, Test Top-1: 68.82%, Test Top-5: 91.02%
+2025-12-12 21:56:16,788 - INFO - 
+Epoch 78/100 - LR: 0.000314
+2025-12-12 21:56:41,340 - INFO - Epoch 78: Train Loss: 2.5696, Train Top-1: 46.26%, Test Loss: 1.7482, Test Top-1: 68.72%, Test Top-5: 91.20%
+2025-12-12 21:56:41,341 - INFO - 
+Epoch 79/100 - LR: 0.000287
+2025-12-12 21:57:05,386 - INFO - Epoch 79: Train Loss: 2.4836, Train Top-1: 48.57%, Test Loss: 1.7536, Test Top-1: 68.37%, Test Top-5: 90.93%
+2025-12-12 21:57:05,527 - INFO - 
+Epoch 80/100 - LR: 0.000262
+2025-12-12 21:57:29,216 - INFO - Epoch 80: Train Loss: 2.5044, Train Top-1: 48.00%, Test Loss: 1.7519, Test Top-1: 68.75%, Test Top-5: 91.00%
+2025-12-12 21:57:29,217 - INFO - 
+Epoch 81/100 - LR: 0.000237
+2025-12-12 21:57:53,263 - INFO - Epoch 81: Train Loss: 2.5213, Train Top-1: 46.36%, Test Loss: 1.7448, Test Top-1: 68.76%, Test Top-5: 91.21%
+2025-12-12 21:57:53,264 - INFO - 
+Epoch 82/100 - LR: 0.000214
+2025-12-12 21:58:17,152 - INFO - Epoch 82: Train Loss: 2.4226, Train Top-1: 51.56%, Test Loss: 1.7231, Test Top-1: 69.15%, Test Top-5: 91.45%
+2025-12-12 21:58:17,448 - INFO - 
+Epoch 83/100 - LR: 0.000192
+2025-12-12 21:58:40,686 - INFO - Epoch 83: Train Loss: 2.5152, Train Top-1: 47.67%, Test Loss: 1.7380, Test Top-1: 69.10%, Test Top-5: 91.44%
+2025-12-12 21:58:40,686 - INFO - 
+Epoch 84/100 - LR: 0.000171
+2025-12-12 21:59:04,815 - INFO - Epoch 84: Train Loss: 2.4154, Train Top-1: 52.15%, Test Loss: 1.7135, Test Top-1: 69.45%, Test Top-5: 91.65%
+2025-12-12 21:59:05,132 - INFO - 
+Epoch 85/100 - LR: 0.000151
+2025-12-12 21:59:29,145 - INFO - Epoch 85: Train Loss: 2.5472, Train Top-1: 44.87%, Test Loss: 1.7306, Test Top-1: 69.27%, Test Top-5: 91.43%
+2025-12-12 21:59:29,145 - INFO - 
+Epoch 86/100 - LR: 0.000132
+2025-12-12 21:59:52,850 - INFO - Epoch 86: Train Loss: 2.5556, Train Top-1: 49.14%, Test Loss: 1.7256, Test Top-1: 69.50%, Test Top-5: 91.51%
+2025-12-12 21:59:53,116 - INFO - 
+Epoch 87/100 - LR: 0.000114
+2025-12-12 22:00:17,037 - INFO - Epoch 87: Train Loss: 2.4168, Train Top-1: 50.18%, Test Loss: 1.7022, Test Top-1: 69.84%, Test Top-5: 91.78%
+2025-12-12 22:00:17,299 - INFO - 
+Epoch 88/100 - LR: 0.000098
+2025-12-12 22:00:41,524 - INFO - Epoch 88: Train Loss: 2.4805, Train Top-1: 49.52%, Test Loss: 1.7112, Test Top-1: 69.64%, Test Top-5: 91.71%
+2025-12-12 22:00:41,525 - INFO - 
+Epoch 89/100 - LR: 0.000082
+2025-12-12 22:01:06,029 - INFO - Epoch 89: Train Loss: 2.4093, Train Top-1: 49.00%, Test Loss: 1.6973, Test Top-1: 70.17%, Test Top-5: 91.72%
+2025-12-12 22:01:06,293 - INFO - 
+Epoch 90/100 - LR: 0.000068
+2025-12-12 22:01:30,166 - INFO - Epoch 90: Train Loss: 2.4906, Train Top-1: 47.65%, Test Loss: 1.6975, Test Top-1: 70.26%, Test Top-5: 91.77%
+2025-12-12 22:01:30,443 - INFO - 
+Epoch 91/100 - LR: 0.000056
+2025-12-12 22:01:54,653 - INFO - Epoch 91: Train Loss: 2.5808, Train Top-1: 47.48%, Test Loss: 1.7008, Test Top-1: 69.95%, Test Top-5: 91.78%
+2025-12-12 22:01:54,654 - INFO - 
+Epoch 92/100 - LR: 0.000044
+2025-12-12 22:02:18,263 - INFO - Epoch 92: Train Loss: 2.4261, Train Top-1: 50.01%, Test Loss: 1.6951, Test Top-1: 70.28%, Test Top-5: 91.80%
+2025-12-12 22:02:18,541 - INFO - 
+Epoch 93/100 - LR: 0.000034
+2025-12-12 22:02:42,577 - INFO - Epoch 93: Train Loss: 2.4558, Train Top-1: 48.09%, Test Loss: 1.6969, Test Top-1: 70.09%, Test Top-5: 91.90%
+2025-12-12 22:02:42,578 - INFO - 
+Epoch 94/100 - LR: 0.000025
+2025-12-12 22:03:06,446 - INFO - Epoch 94: Train Loss: 2.3934, Train Top-1: 52.29%, Test Loss: 1.6915, Test Top-1: 70.49%, Test Top-5: 91.90%
+2025-12-12 22:03:06,722 - INFO - 
+Epoch 95/100 - LR: 0.000018
+2025-12-12 22:03:30,207 - INFO - Epoch 95: Train Loss: 2.3669, Train Top-1: 53.14%, Test Loss: 1.6933, Test Top-1: 70.24%, Test Top-5: 91.84%
+2025-12-12 22:03:30,207 - INFO - 
+Epoch 96/100 - LR: 0.000012
+2025-12-12 22:03:54,182 - INFO - Epoch 96: Train Loss: 2.4133, Train Top-1: 49.80%, Test Loss: 1.6940, Test Top-1: 70.33%, Test Top-5: 91.78%
+2025-12-12 22:03:54,183 - INFO - 
+Epoch 97/100 - LR: 0.000007
+2025-12-12 22:04:18,056 - INFO - Epoch 97: Train Loss: 2.4596, Train Top-1: 50.42%, Test Loss: 1.6944, Test Top-1: 70.25%, Test Top-5: 91.79%
+2025-12-12 22:04:18,057 - INFO - 
+Epoch 98/100 - LR: 0.000004
+2025-12-12 22:04:42,519 - INFO - Epoch 98: Train Loss: 2.3866, Train Top-1: 51.58%, Test Loss: 1.6898, Test Top-1: 70.23%, Test Top-5: 91.90%
+2025-12-12 22:04:42,520 - INFO - 
+Epoch 99/100 - LR: 0.000002
+2025-12-12 22:05:05,985 - INFO - Epoch 99: Train Loss: 2.4941, Train Top-1: 50.03%, Test Loss: 1.6957, Test Top-1: 70.17%, Test Top-5: 91.75%
+2025-12-12 22:05:06,114 - INFO - 
+Training completed! Best test accuracy: 70.49%
+2025-12-12 22:05:06,116 - INFO - Metrics saved to /root/sy/DeepLearning-Project3/experiments/logs/vit_improved_v1_metrics.json

@@ -36,15 +36,17 @@ class Config:
     in_channels: int = 3
     num_classes: int = 100
     
-    embed_dim: int = 192  # Embedding dimension
-    depth: int = 9  # Number of transformer blocks
-    num_heads: int = 3  # Number of attention heads
+    # 🚀 改进: 增加模型容量以提升表达能力
+    embed_dim: int = 224  # Embedding dimension (192 → 224)
+    depth: int = 10  # Number of transformer blocks (9 → 10)
+    num_heads: int = 4  # Number of attention heads (3 → 4)
     mlp_ratio: float = 4.0  # MLP hidden dim = embed_dim * mlp_ratio
     
     qkv_bias: bool = True
-    drop_rate: float = 0.0  # Dropout rate
-    attn_drop_rate: float = 0.0  # Attention dropout rate
-    drop_path_rate: float = 0.1  # Stochastic depth rate
+    # 🚀 改进: 增加Dropout正则化防止过拟合
+    drop_rate: float = 0.1  # Dropout rate (0.0 → 0.1)
+    attn_drop_rate: float = 0.1  # Attention dropout rate (0.0 → 0.1)
+    drop_path_rate: float = 0.2  # Stochastic depth rate (0.1 → 0.2)
     
     # Innovation options
     use_cnn_stem: bool = True  # Use CNN stem instead of pure patch embedding
@@ -56,20 +58,24 @@ class Config:
     # ============================================================
     seed: int = 42
     num_epochs: int = 200
-    batch_size: int = 128
-    num_workers: int = 4
+    batch_size: int = 256  # 双GPU优化 (128 → 256)
+    num_workers: int = 8  # 增加数据加载线程 (4 → 8)
     pin_memory: bool = True
     
     # Optimizer
     optimizer: str = 'adamw'
-    learning_rate: float = 1e-3
+    # 🚀 改进: 优化学习率以配合更大batch size和模型
+    learning_rate: float = 2e-3  # (1e-3 → 2e-3)
     weight_decay: float = 0.05
-    betas: tuple = (0.9, 0.999)
+    betas: tuple = (0.9, 0.95)  # (0.9, 0.999) → (0.9, 0.95)
     grad_clip: float = 1.0  # Gradient clipping
+    
+    # 🚀 改进: Label Smoothing提升泛化能力
+    label_smoothing: float = 0.1  # 新增: 软化标签
     
     # Learning rate scheduler
     lr_scheduler: str = 'cosine'
-    warmup_epochs: int = 10
+    warmup_epochs: int = 15  # (10 → 15) 增加warmup稳定训练
     min_lr: float = 1e-6
     
     # ============================================================
@@ -80,7 +86,8 @@ class Config:
     random_horizontal_flip: bool = True
     
     # Advanced augmentation
-    use_autoaugment: bool = False
+    # 🚀 改进: 启用AutoAugment显著提升泛化能力
+    use_autoaugment: bool = True  # (False → True) ⭐ 重要改进
     use_randaugment: bool = False
     use_cutout: bool = True
     cutout_length: int = 16
